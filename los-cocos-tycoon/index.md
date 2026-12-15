@@ -21,4 +21,4 @@ haciendo crecer el centro recreativo más querido de las sierras.
 - Juntá propinas, aprovechá la hora pico y recibí a la excursión escolar.
 - El parque sigue funcionando mientras no estás.
 
-Sin anuncios, sin compras dentro de la app y sin conexión a Internet. Apto para todas las edades.
+Sin anuncios, sin compras dentro de la app y se juega sin conexión a Internet. Apto para todas las edades.
